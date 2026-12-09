@@ -351,9 +351,9 @@ GEM
       gli
       hashie
       logger
-    strava-ruby-client (3.1.0)
+    strava-ruby-client (3.3.0)
       activesupport
-      faraday (>= 2.0)
+      faraday (>= 2.14.4)
       faraday-multipart (>= 1.0)
       hashie
     stripe (13.5.2)
