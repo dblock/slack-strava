@@ -1,5 +1,6 @@
 ### Changelog
 
+* 2026/12/13: Respond to unsupported HTTP methods with a quiet 405 and stop reporting Grape 4xx client errors (`405`, `Not Found`, parameter validation) to New Relic ([#322](https://github.com/dblock/slack-strava/pull/322)) - [@dblock](https://github.com/dblock), [@Claude](https://claude.com/claude-code).
 * 2026/12/09: Update strava-ruby-client to 3.3.0, which retries Strava requests that fail with 502, 503, 504, 597 or a connection error ([#321](https://github.com/dblock/slack-strava/pull/321)) - [@dblock](https://github.com/dblock).
 * 2026/11/25: Remove Renovate; dependencies are updated in periodic dependency sweeps ([#319](https://github.com/dblock/slack-strava/pull/319)) - [@dblock](https://github.com/dblock).
 * 2026/11/20: Update rack to 3.2.9 and httparty to 0.25.0 ([#318](https://github.com/dblock/slack-strava/pull/318)) - [@dblock](https://github.com/dblock).
